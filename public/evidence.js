@@ -232,10 +232,12 @@
   function periodNearest(periods,index) {
     return periods.reduce((best,period)=>!best||Math.abs(period[2]-index)<Math.abs(best[2]-index)?period:best,null);
   }
+  // "not just on X" or "not only on X" describes wider spending, so negated wording does not count.
+  const exclusiveWording = claim => /(?<!\bnot\s)(?<!n['’]t\s)\b(?:alone|solely|exclusively|only on|just on|entirely on)\b/i.test(claim);
   function namesProjectScope(claim,projectTitle) {
     const text=claim.toLocaleLowerCase("en-GB");
     if(text.includes(projectTitle.toLocaleLowerCase("en-GB")))return true;
-    if(/\b(?:alone|solely|exclusively|only on|just on|entirely on)\b/.test(text))return true;
+    if(exclusiveWording(text))return true;
     const skip=new Set(["for","and","the","with","from","of","to","in","on","a","an"]);
     const stem=word=>word.replace(/(?:ies|es|s)$/,"");
     const words=projectTitle.toLocaleLowerCase("en-GB").split(/[^\p{L}\p{N}]+/u).filter(word=>word.length>2&&!skip.has(word)).map(stem);
@@ -271,10 +273,11 @@
     const matchedAmount = amounts.includes(r.pounds);
     const namesProject = namesProjectScope(claim,title(org));
     const broaderScope = /\b(?:across|wider|broader|all charitable|whole charity|whole organisation|includes other|including other|several programmes|multiple programmes)\b/i.test(claim);
-    const exclusive = /\b(?:alone|solely|exclusively|only on|just on|entirely on)\b/i.test(claim);
+    const exclusive = exclusiveWording(claim);
     const scopeQuestion = matchedAmount && !r.grant && namesProject && (exclusive || !broaderScope);
-    const lower = claim.toLocaleLowerCase("en-GB");
-    const otherOrg = !lower.includes(org.name.toLocaleLowerCase("en-GB")) && window.WE_ORGS.find(o => o.id!==org.id && lower.includes(o.name.toLocaleLowerCase("en-GB")));
+    // Names are matched as capitalised whole words, so "people without shelter" is not read as Shelter.
+    const namesOrg = name => new RegExp("(?<![\\p{L}\\p{N}])"+name.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![\\p{L}\\p{N}])","u").test(claim);
+    const otherOrg = !claim.toLocaleLowerCase("en-GB").includes(org.name.toLocaleLowerCase("en-GB")) && window.WE_ORGS.find(o => o.id!==org.id && namesOrg(o.name));
     const headline = otherOrg ? "The claim names a different organisation"
       : scopeQuestion ? "Check whether the amount belongs to this project"
       : hasAmount && !matchedAmount ? "Amount differs from the selected record"

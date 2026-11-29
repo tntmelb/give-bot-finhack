@@ -17,6 +17,49 @@ For an established app, extract the package to a temporary folder first. Compare
 - Enable HTTPS on the deployed demo to use browser sharing and secure browser APIs. Open the link in a fresh browser to test the empty ledger, sample order and charity pages.
 - The original mobile QR image points to the live Give Bot site. If your pitch should open your new GitHub-backed deployment, update public/assets/mobile-link.png after your public URL is known.
 
+## Run locally
+
+Requirements: Node.js 18 or later (for the build) and Python 3 (for the local server). There are no npm packages to install.
+
+1. `git clone https://github.com/tntmelb/give-bot-finhack.git && cd give-bot-finhack`
+2. `npm run dev`, then open http://localhost:4173/ to work from `public/`.
+3. `npm run build` to copy `public/` into `demo-dist/`, the folder that gets published.
+4. `python3 -m http.server 4180 --directory demo-dist` to check the production build at http://localhost:4180/.
+
+## Deploy to Netlify
+
+`netlify.toml` in the repository root already holds the settings, so Netlify needs no manual configuration.
+
+| Setting | Value |
+| --- | --- |
+| Base directory | (leave empty) |
+| Build command | `npm run build` |
+| Publish directory | `demo-dist` |
+| Functions directory | (none) |
+| Environment variables | (none required) |
+
+Deploy from GitHub:
+
+1. Sign in at https://app.netlify.com and choose **Add new site → Import an existing project**.
+2. Choose **GitHub**, authorise Netlify and pick `tntmelb/give-bot-finhack`.
+3. Choose the branch to deploy (`main` after the pull request is merged).
+4. Leave the build settings as detected from `netlify.toml` and select **Deploy site**.
+5. Optionally rename the site under **Site configuration → Change site name** to get `https://<name>.netlify.app`.
+
+Deploy from the command line instead: `npm run build`, then `npx netlify-cli deploy --prod --dir demo-dist`.
+
+Every page is a hash route such as `#insights/methodology`, so the site needs no redirect rules and all asset paths are relative. The app needs no API keys or secrets. Netlify serves it over HTTPS, which the copy-link and sharing features require.
+
+## Prototype limitations
+
+- Orders, cashback, pledges and refunds are samples. No money moves and no retailer or charity is contacted.
+- Sample orders, receipts, groups and fundraisers are saved in the visitor's browser (`localStorage`). They persist across refreshes on that device and are not shared between devices or people. If the browser blocks storage, the app says the change will be lost on refresh.
+- A fundraiser created in the demo opens only in the browser that created it; its link does not work for other visitors. The two example fundraisers and all charity pages have links that work for everyone.
+- Shared accounts and shared fundraisers need the separately hosted service (`/api/cashback`, `/api/funding`), which this static demo does not include or call.
+- John Lewis, Argos and Boots list department rates for reference; their sample orders use the store-wide rate.
+- The evidence check compares a claim's topic, source link, amount, reporting period and scope with the published reference. It does not read the linked document or authenticate it.
+- Retailer rates are illustrative, and the Cerise+SPTF collaboration is a proposal.
+
 ## Where the images go
 
 The website serves the contents of public/ at its root. A file in public/assets/uk/methodology/ therefore has the URL /assets/uk/methodology/. Preserve the filenames, capitalisation and directory structure.

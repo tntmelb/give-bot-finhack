@@ -1,0 +1,19 @@
+# Give Bot is a static site: the build copies public/ into demo-dist/.
+[build]
+  command = "npm run build"
+  publish = "demo-dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Pages use hash routes (#merchant/adidas), so no redirect rules are needed.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

@@ -164,7 +164,7 @@
       ${field("goal","Funding goal (£)",'type="number" inputmode="decimal" step="0.01" min="0.01" max="1000000" required placeholder="e.g. 350"',p.goalPence?formatNumber(p.goalPence):"")}</div>
       ${area("description","What will the group do with the funding?",15,1600,p.description)}
       ${field("action","How can people help beyond money?",'required minlength="3" maxlength="240" placeholder="e.g. Collect supplies on a Saturday"',p.action)}
-      <p class="gf-note">Your project and organiser name will be visible to other people with access to Give Bot. Pledges are illustrative and no payments are collected.</p>
+      <p class="gf-note">${preview?"This is a device preview. Your project is saved only in this browser, so its link will not open for other people or on another device.":"Your project and organiser name will be visible to other people with access to Give Bot."} Pledges are illustrative and no payments are collected.</p>
       ${msg}<div class="action-row"><button type="submit" class="primary">Create project</button><a href="#fundraisers" class="secondary">Cancel</a></div></form>`+
       (template ? window.GiveAI.fundraiserPanel(currentCtx,p) : "");
   }
@@ -182,7 +182,7 @@
     const updates=entries.map(e=>`<article class="gf-entry"><div><b>${e.kind==="spending"?"Sample spending · "+money(e.amountPence):"Progress update"}</b><small>${date(e.created)}</small></div><p>${escape(e.note)}</p>${e.source ? `<a href="${escape(e.source)}" rel="noopener noreferrer" target="_blank" class="textbtn">View supporting source</a>`:""}${e.kind==="spending" && window.GiveEvidence?.communityReview ? window.GiveEvidence.communityReview(currentCtx,p,e) : ""}</article>`).join("");
     return back+`<div class="page-title gf-detail-heading">${organiserLogo(p.logo,p.groupName,icons[p.category])}<div>${badge(p.category)}<h1>${escape(p.title)}</h1><p>${escape(p.groupName)} · ${escape(p.location)}</p></div></div>`+modeNote()+
       `<div class="gf-detail"><div><section class="gf-surface"><h2>The project</h2><p class="gf-prose">${escape(p.description)}</p><h3>Another way to help</h3><p class="gf-prose">${escape(p.action)}</p>
-      <button type="button" class="textbtn" data-gf-copy>Copy project link</button><div class="action-row"><button type="button" class="secondary" data-give-campaign="${escape(p.id)}">Choose for cashback</button></div></section>
+      <button type="button" class="textbtn" data-gf-copy>${preview&&!p.template?"Copy link for this browser":"Copy project link"}</button><div class="action-row"><button type="button" class="secondary" data-give-campaign="${escape(p.id)}">Choose for cashback</button></div></section>
       ${window.GiveAI.fundraiserPanel(currentCtx,p)}
       ${window.GiveEvidence.fundraiserPanel(currentCtx,p,entries)}
       <section class="gf-surface"><div class="gf-section-head"><h2>Updates and spending</h2>${refreshButton}</div><p class="gf-muted">Entries come from the organising group. Open the supporting sources to review them.</p>
@@ -238,7 +238,7 @@
       refresh(id);
     }
     else if(button.hasAttribute("data-gf-copy")){
-      try{await navigator.clipboard.writeText(location.href);currentCtx.notify("Project link copied.");}
+      try{await navigator.clipboard.writeText(location.href);currentCtx.notify(preview&&!String(location.hash).includes("template-")?"Link copied. It opens this project only in this browser.":"Project link copied.");}
       catch{currentCtx.modal('<div class="dialog-body"><h2>Project link</h2>'+field("link","Copy this address","readonly",location.href)+'</div>');}
     }
   });
@@ -275,6 +275,10 @@
       else if(kind==="logo")input={previousRevision:form.dataset.revision || null};
       else if(kind==="pledges")input={amountPence:toPence(get("amount"),10000000)};
       else input={note:get("note"),source:normalSource(get("source"),kind==="spending"),amountPence:kind==="spending"?toPence(get("amount"),100000000):0};
+      // Browser constraints run before trimming, so a field of spaces can pass them.
+      const needs=(key,min,label)=>{if(input[key].length<min)throw Error(label+" needs at least "+min+" characters.");};
+      if(kind==="create"){needs("title",3,"Project title");needs("groupName",2,"Organising group");needs("location",2,"Town or neighbourhood");needs("description",15,"The funding description");needs("action",3,"The way people can help");if(!input.category)throw Error("Choose a project theme.");}
+      else if(kind!=="logo" && kind!=="pledges")needs("note",5,kind==="spending"?"The spending description":"The update");
       if(kind==="logo" || kind==="create"){
         const file=form.querySelector("[data-gf-logo]").files?.[0];
         if(file)input.logo=await prepareFile(file);

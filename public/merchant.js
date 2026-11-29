@@ -80,6 +80,7 @@
         <thead><tr><th scope="col">${ctx.t("Ngành hàng", "Department")}</th><th scope="col">${ctx.t("Tỷ lệ mẫu", "Sample rate")}</th></tr></thead>
         <tbody>${rates}</tbody>
       </table>
+      ${(window.WE_BRANDS?.[merchant.id] || []).length ? "" : `<p class="wa-note">${ctx.t("Các tỷ lệ này chỉ để tham khảo. Đơn mẫu tại cửa hàng này dùng tỷ lệ chung của cửa hàng.", "These department rates are for reference. A sample order here uses the store-wide rate shown beside this page.")}</p>`}
     </section>`;
   }
 

@@ -208,25 +208,40 @@
   }
   function amountsInPounds(claim) {
     const found=[];
-    const parse=(value,scale)=>{
+    const parse=(value,scale,index)=>{
       const mult={k:1e3,thousand:1e3,m:1e6,million:1e6,bn:1e9,billion:1e9};
-      const pounds=Number(value.replaceAll(",",""))*(mult[(scale||"").toLowerCase()]||1);
-      if(Number.isFinite(pounds))found.push(pounds);
+      const pounds=Math.round(Number(value.replaceAll(",",""))*(mult[(scale||"").toLowerCase()]||1)*100)/100;
+      if(Number.isFinite(pounds))found.push({pounds,index});
     };
     const prefix=/(?:£|GBP)\s*(\d[\d,]*(?:\.\d+)?)\s*(thousand|million|billion|bn|k|m)?\b/gi;
     const suffix=/\b(\d[\d,]*(?:\.\d+)?)\s*(thousand|million|billion|bn|k|m)?\s*(?:pounds|GBP)\b/gi;
-    for(const match of claim.matchAll(prefix))parse(match[1],match[2]);
-    for(const match of claim.matchAll(suffix))parse(match[1],match[2]);
-    return [...new Set(found)];
+    for(const match of claim.matchAll(prefix))parse(match[1],match[2],match.index);
+    for(const match of claim.matchAll(suffix))parse(match[1],match[2],match.index);
+    return found;
   }
   function reportingPeriods(text) {
     const result = [];
     for (const match of String(text).matchAll(/\b((?:19|20)\d{2})(?:\s*[/–-]\s*((?:19|20)\d{2}|\d{2}))?\b/g)) {
       const start = Number(match[1]);
       const end = match[2] ? Number(match[2].length === 2 ? String(start).slice(0,2) + match[2] : match[2]) : start;
-      result.push([start,end]);
+      result.push([start,end,match.index]);
     }
     return result;
+  }
+  // A claim can list several figures; each amount belongs to the year written closest to it.
+  function periodNearest(periods,index) {
+    return periods.reduce((best,period)=>!best||Math.abs(period[2]-index)<Math.abs(best[2]-index)?period:best,null);
+  }
+  function namesProjectScope(claim,projectTitle) {
+    const text=claim.toLocaleLowerCase("en-GB");
+    if(text.includes(projectTitle.toLocaleLowerCase("en-GB")))return true;
+    if(/\b(?:alone|solely|exclusively|only on|just on|entirely on)\b/.test(text))return true;
+    const skip=new Set(["for","and","the","with","from","of","to","in","on","a","an"]);
+    const stem=word=>word.replace(/(?:ies|es|s)$/,"");
+    const words=projectTitle.toLocaleLowerCase("en-GB").split(/[^\p{L}\p{N}]+/u).filter(word=>word.length>2&&!skip.has(word)).map(stem);
+    const claimWords=new Set(text.split(/[^\p{L}\p{N}]+/u).map(stem));
+    const hits=words.filter(word=>claimWords.has(word)).length;
+    return words.length>0&&hits>=Math.min(2,words.length);
   }
   function reviewClaim(org,claim,url) {
     const r=reports[org.id];
@@ -241,14 +256,20 @@
       else if(sources.some(s=>s.hostname===cited.hostname))sourceMessage="The website appears in this project’s source list. This specific page has not been reviewed.";
       else sourceMessage="This link is outside the project’s reviewed source list. Give Bot has not read or authenticated it.";
     }
-    const amounts=amountsInPounds(claim);
+    const amountEntries=amountsInPounds(claim);
+    const amounts=[...new Set(amountEntries.map(entry=>entry.pounds))];
     const hasAmount=amounts.length>0;
     const claimPeriods = reportingPeriods(claim), reportPeriods = reportingPeriods(r.finance[1]);
     const hasPeriod = claimPeriods.length > 0;
-    const samePeriod = claimPeriods.some(([a,b]) => reportPeriods.some(([c,d]) => a===c && b===d));
+    const inReport = period => Boolean(period) && reportPeriods.some(([c,d]) => period[0]===c && period[1]===d);
+    const matchedEntries = amountEntries.filter(entry => entry.pounds===r.pounds);
+    // The published amount must sit beside the published period, not beside another figure's year.
+    const samePeriod = matchedEntries.length
+      ? matchedEntries.some(entry => inReport(periodNearest(claimPeriods,entry.index)))
+      : claimPeriods.some(inReport);
     const financialSource = Boolean(cited && cited.href===normalURL(r.finance[2])?.href);
     const matchedAmount = amounts.includes(r.pounds);
-    const namesProject = claim.toLocaleLowerCase("en-GB").includes(title(org).toLocaleLowerCase("en-GB"));
+    const namesProject = namesProjectScope(claim,title(org));
     const broaderScope = /\b(?:across|wider|broader|all charitable|whole charity|whole organisation|includes other|including other|several programmes|multiple programmes)\b/i.test(claim);
     const scopeQuestion = matchedAmount && !r.grant && namesProject && !broaderScope;
     const headline = scopeQuestion ? "Check whether the amount belongs to this project"

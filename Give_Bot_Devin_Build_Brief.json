@@ -1,0 +1,1931 @@
+{
+  "product": {
+    "name": "Give Bot",
+    "language": "British English",
+    "locale": "en-GB",
+    "currency": "GBP",
+    "tagline": "Make your money work for what matters to you.",
+    "purpose": "Help UK shoppers select a cause, direct sample cashback, check what published evidence supports and take practical action with their time or skills.",
+    "navigation": [
+      "Overview",
+      "Shop",
+      "Causes",
+      "Fundraisers",
+      "My impact",
+      "Ask Give Bot"
+    ],
+    "design": {
+      "forest": "#153d30",
+      "citron": "#d9ef75",
+      "background": "#f8faf5",
+      "ink": "#162c23",
+      "layout": "Responsive cards with original organiser marks and credited photography. Provide labelled controls, keyboard access and mobile bottom navigation."
+    }
+  },
+  "product_rules": [
+    "Rates and pledges are illustrative. Give each sample basket one receipt, use integer pence, round once, avoid duplicate allocations and reverse the original amount on a full refund. Official charity appeals take visitors to the charity website for real giving.",
+    "Use the supplied source URLs for provenance. Check visual identity, attribution and permissions before publishing downloaded images. Use a programme’s own logo where available and its organiser’s logo where appropriate. Allow organisers to upload, replace or remove their own logo. A directory listing does not establish a commercial arrangement.",
+    "Support charity selection, saved groups, retailer search, cause-linked shopping receipts, shared projects, itemised organiser updates, refund adjustments and the six tools below. Keep the two example fundraisers clearly labelled when adapting their templates."
+  ],
+  "methodology_reference": {
+    "name": "Cerise+SPTF",
+    "official_website": "https://cerise-sptf.org/",
+    "reference_title": "Universal Standards for Social and Environmental Performance Management",
+    "reference_url": "https://cerise-sptf.org/universal-standards/",
+    "reference_scope": "Practices for financial service providers that manage their social and environmental performance in responsible inclusive finance.",
+    "give_bot_application": "Ask who participated, what changed for participants and which dated source documents each figure. Catch22’s The Hive illustrates the difference between visits recorded and progress towards personal goals.",
+    "collaboration_status": "Proposed",
+    "proposed_role": "Give Bot proposes collaborating with Cerise+SPTF on how projects measure and report outcomes.",
+    "accountability": "Give Bot designed the five checks and calculates the evidence-coverage score. Its spending tool compares claims with published figures. Independent payment verification would require original records and a human reviewer.",
+    "logo": {
+      "alt": "Cerise+SPTF",
+      "branding_kit_page_url": "https://en.spi-online.org/resources/view/cerise-sptf-branding-kit",
+      "branding_kit_zip_url": "https://en.spi-online.org/files/branding-kit/cerise-sptf-branding-kit.zip",
+      "official_png_path_in_zip": "cerise-sptf-branding-kit/Logos/logo-cerise-sptf.png",
+      "official_svg_url": "https://en.spi-online.org/assets/images/a/cerise-sptf-logo-62736931.svg",
+      "handoff_filename": "Cerise_SPTF_Official_Logo.png",
+      "served_path": "/assets/uk/methodology/cerise-sptf.png",
+      "original_png_pixels": {
+        "width": 2609,
+        "height": 543
+      },
+      "presentation": "Use the original colours, preserve the horizontal proportions and keep clear space on a light background. In adjacent copy, identify the role of Cerise+SPTF as the standards publisher."
+    },
+    "methodology_route": "#insights/methodology",
+    "live_reference_url": "https://give-bot.nhutritran-97.chatgpt.site/#insights/methodology",
+    "placements": [
+      "Overview beside the AI tools",
+      "AI impact overview",
+      "Methodology link beside each supported charity’s score and in its detailed analysis",
+      "Ask Give Bot, About and the evidence checks for community fundraisers",
+      "Methodology page with named standards, original logo, project example and official standards link"
+    ],
+    "card_title": "How Cerise+SPTF informs our approach",
+    "page_title": "How Give Bot scores impact evidence"
+  },
+  "behaviours": [
+    {
+      "name": "AI-assisted impact evidence score",
+      "expected": "For each supported cause, show outcomes, period, source, financing scope and evidence gaps. Explain the score out of 100 and each criterion.",
+      "maximum_points": {
+        "named_intervention": 15,
+        "measured_delivery": 25,
+        "participant_outcomes": 25,
+        "spending_detail": 25,
+        "AI_topic_check": 10
+      },
+      "interpretation": "Give Bot’s score describes the coverage of published evidence. Establishing causal impact requires an evaluation. Distinguish project, service-category and whole-charity spending. Credit Cerise+SPTF for its inclusive-finance standards and identify the proposed collaboration as described in methodology_reference.",
+      "methodology_reference_url": "https://cerise-sptf.org/universal-standards/"
+    },
+    {
+      "name": "Personalised action ideas",
+      "expected": "Use a real text model to match interests and recommend time, skill or in-kind contributions on each charity, fundraiser and template page. Offer a locally relevant business action and a related organisation. Let the shopper save or complete an action and keep its intended beneficiary.",
+      "example": "For the woodland project, ask a nearby garden centre to lend spades; first check the school planting planner. For the Oxford pantry, check what surplus a grocer could offer against Oxford Food Hub guidance.",
+      "interpretation": "Offer concrete next steps with sources. An organiser must confirm local eligibility, availability and participation."
+    },
+    {
+      "name": "Purchase and business clash check",
+      "expected": "At the retailer or department, compare basket text and a specific seller claim with the cause. Show the wording that triggered the flag, a practical follow-up question and dated evidence when available.",
+      "example": "Woodland Trust plus “The shop calls the trainers sustainable with no evidence” asks for the percentage, material or comparison underlying the claim.",
+      "interpretation": "Flag potential conflicts. Do not infer wrongdoing by a whole company from one generic product claim. Explain when information is insufficient."
+    },
+    {
+      "name": "Weekly and monthly digital tokens",
+      "expected": "Generate a shareable summary and downloadable image by cause and period. Separate personal giving, sample cashback, sample pledges and retailer-reported allocations. Include hours, trees planted or protected, kg CO₂e reduced and kg CO₂e avoided.",
+      "interpretation": "Require a note or measurement source for personal activity. Distinguish reported and estimated figures; keep private notes out of the share image. Use UK-local dates, prevent duplicate entries and avoid automatic money-to-tree or money-to-carbon conversion."
+    },
+    {
+      "name": "International similarity",
+      "expected": "Offer named overseas comparisons with source links, shared characteristics, a percentage and an explanation of its calculation.",
+      "weights": {
+        "purpose": 35,
+        "activities": 25,
+        "people_reached": 20,
+        "setting": 10,
+        "AI_topic_match": 10
+      },
+      "interpretation": "For each dimension, compare shared and distinct tags; a topic match can add 10 points. Similar programmes need not deliver equally effective outcomes."
+    },
+    {
+      "name": "AI-assisted spending transparency",
+      "expected": "Show the amount, period, spending scope and published source. Compare a claim with reviewed figures and surface inconsistencies. On community projects check that itemised amounts reconcile with the organiser’s total and identify which entries have a source.",
+      "interpretation": "A source link or matching numbers cannot independently authenticate payments, receipts, purpose or outcomes."
+    }
+  ],
+  "demo_acceptance": [
+    {
+      "input": "Choose Woodland Trust. Open adidas UK → Trainers and log a £50 eligible sample order at the 4% example rate.",
+      "expected": "£2.00 sample allocation with one receipt. Retrying the same order does not increase giving. A full refund reverses £2.00."
+    },
+    {
+      "input": "Enter “The shop calls the trainers sustainable with no evidence” in the business-claim field.",
+      "expected": "A possible clash plus a request for product-specific support. No accusation about the retailer."
+    },
+    {
+      "input": "Open the woodland project. Compare National Tree Day, Ireland. Inspect an amount from Woodland Trust’s accounts and then change that amount.",
+      "expected": "Display a similarity percentage and its components; indicate the scope of charitable expenditure, and detect the altered figure."
+    },
+    {
+      "input": "Using a demo profile, record one volunteer hour and two trees personally planted with a measurement note. View both periods.",
+      "expected": "Weekly and monthly tokens separately show hours, trees and sample money. No CO₂e figure appears without an entry. Source notes stay private."
+    },
+    {
+      "input": "From the home page and AI impact overview, find Cerise+SPTF. Follow the methodology links from Catch22 and Woodland Trust. Open #insights/methodology directly and refresh at mobile and desktop widths.",
+      "expected": "The local official logo renders at its original ratio. The methodology links to the Universal Standards, identifies the proposed collaboration and explains Give Bot’s responsibility for the score. Each supported project links to it beside its score. The detailed analysis identifies the scope of financial evidence."
+    }
+  ],
+  "retailers": [
+    {
+      "id": "amazon",
+      "name": "Amazon UK",
+      "category": "general",
+      "uk_site_url": "https://www.amazon.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Amazon_2024.svg/250px-Amazon_2024.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+      "featured_photo_source_url": "https://commons.wikimedia.org/wiki/File:Amazon_-_official_opening_(6352123585).jpg",
+      "featured_photo_credit": "Chris Watt / Scottish Government · CC BY 2.0",
+      "featured_photo_alt": "Parcels inside Amazon’s fulfilment centre in Dunfermline, Fife"
+    },
+    {
+      "id": "adidas",
+      "name": "adidas UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.adidas.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/250px-Adidas_2022_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Adidas",
+      "featured_photo_source_url": "https://www.adidas-group.com/en/media/press-releases/creating-the-future-for-london-adidas-re-imagines-the-retail-experience-with-new-oxford-street-flagship-store",
+      "featured_photo_credit": "adidas Group · London flagship, Oxford Street",
+      "featured_photo_alt": "Inside the adidas flagship store on Oxford Street, London"
+    },
+    {
+      "id": "johnlewis",
+      "name": "John Lewis & Partners",
+      "category": "general",
+      "uk_site_url": "https://www.johnlewis.com/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/john-lewis.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/john-lewis-and-partners/",
+      "featured_photo_source_url": "https://commons.wikimedia.org/wiki/File:John_Lewis_Store%2C_Oxford_Street%2C_London_W1_during_COVID_lock_down.jpg",
+      "featured_photo_credit": "Kwh1050 · CC BY-SA 4.0",
+      "featured_photo_alt": "The John Lewis department store on Oxford Street, London"
+    },
+    {
+      "id": "argos",
+      "name": "Argos",
+      "category": "general",
+      "uk_site_url": "https://www.argos.co.uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://media.4rgos.it/i/Argos/logo_argos2x?w=120&h=103&qlt=75&fmt=png",
+      "logo_provenance_page_url": "https://www.argos.co.uk/",
+      "featured_photo_source_url": "https://commons.wikimedia.org/wiki/File:Argos_shopfront,_Treliske_Retail_Park,_Truro,_Cornwall_-_July_2024.jpg",
+      "featured_photo_credit": "Mutney · CC0",
+      "featured_photo_alt": "Argos shopfront at Treliske Retail Park, Truro, Cornwall"
+    },
+    {
+      "id": "boots",
+      "name": "Boots",
+      "category": "beauty",
+      "uk_site_url": "https://www.boots.com/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://www.boots-uk.com/newsroom/news-item/new-boots-beauty-concept-store-opens-offering-over-250-of-the-uk-s-leading-beauty-brands-and-new-industry-leading-skin-care-services/",
+      "featured_photo_source_url": "https://www.boots-uk.com/newsroom/news-item/new-boots-beauty-concept-store-opens-offering-over-250-of-the-uk-s-leading-beauty-brands-and-new-industry-leading-skin-care-services/",
+      "featured_photo_credit": "Boots UK",
+      "featured_photo_alt": "Beauty counters inside Boots at Battersea Power Station, London"
+    },
+    {
+      "id": "marksandspencer",
+      "name": "Marks & Spencer",
+      "category": "general",
+      "uk_site_url": "https://www.marksandspencer.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://corporate.marksandspencer.com/newsroom/media-library",
+      "featured_photo_source_url": "https://corporate.marksandspencer.com/newsroom/media-library",
+      "featured_photo_credit": "Marks & Spencer",
+      "featured_photo_alt": "M&S Food entrance at Elephant and Castle in London"
+    },
+    {
+      "id": "very",
+      "name": "Very",
+      "category": "general",
+      "uk_site_url": "https://www.very.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://www.very.co.uk/",
+      "featured_photo_source_url": "https://www.theverygroup.com/media/news/2026/very-launches-new-multi-category-atl-campaign-led-by-in-house-teams-/",
+      "featured_photo_credit": "The Very Group",
+      "featured_photo_alt": "Rooms from Very’s UK autumn shopping campaign"
+    },
+    {
+      "id": "ebay",
+      "name": "eBay UK",
+      "category": "general",
+      "uk_site_url": "https://www.ebay.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://www.ebay.co.uk/",
+      "featured_photo_source_url": "https://www.ebayinc.com/stories/press-room/uk/ebay-uk-launches-official-thule-store/",
+      "featured_photo_credit": "eBay UK",
+      "featured_photo_alt": "A roof box and outdoor gear from Thule’s eBay UK store launch"
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy UK",
+      "category": "general",
+      "uk_site_url": "https://www.etsy.com/uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://www.etsy.com/uk/",
+      "featured_photo_source_url": "https://www.etsy.com/news/lisa-says-gah-launches-first-ever-home-collection-with-etsy-design-award-winners-spotlighting-a-new-creative-class-of-makers",
+      "featured_photo_credit": "Etsy",
+      "featured_photo_alt": "An outdoor display of designs from the Lisa Says Gah and Etsy home collection"
+    },
+    {
+      "id": "selfridges",
+      "name": "Selfridges",
+      "category": "general",
+      "uk_site_url": "https://www.selfridges.com/GB/en/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://www.selfridges.com/GB/en/",
+      "featured_photo_source_url": "https://www.selfridges.com/GB/en/features/info/stores/london/",
+      "featured_photo_credit": "Selfridges",
+      "featured_photo_alt": "Selfridges’ flagship department store on Oxford Street, London"
+    },
+    {
+      "id": "fenwick",
+      "name": "Fenwick",
+      "category": "general",
+      "uk_site_url": "https://www.fenwick.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://fenwick.co.uk/",
+      "featured_photo_source_url": "https://fenwick.co.uk/pages/newcastle",
+      "featured_photo_credit": "Fenwick",
+      "featured_photo_alt": "The Beauty Hall inside Fenwick Newcastle"
+    },
+    {
+      "id": "harrods",
+      "name": "Harrods",
+      "category": "general",
+      "uk_site_url": "https://www.harrods.com/en-gb",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-harrods-1586341717.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/harrods/"
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA UK",
+      "category": "general",
+      "uk_site_url": "https://www.ikea.com/gb/en/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ikea_logo.svg/250px-Ikea_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/IKEA"
+    },
+    {
+      "id": "dunelm",
+      "name": "Dunelm",
+      "category": "general",
+      "uk_site_url": "https://www.dunelm.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-dunelm-1598973420.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/dunelm/"
+    },
+    {
+      "id": "thewhitecompany",
+      "name": "The White Company",
+      "category": "general",
+      "uk_site_url": "https://www.thewhitecompany.com/uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-the-white-company.svg.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/the-white-company/"
+    },
+    {
+      "id": "habitat",
+      "name": "Habitat",
+      "category": "general",
+      "uk_site_url": "https://www.habitat.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/screenshot-2025-05-28-165621.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/habitat/"
+    },
+    {
+      "id": "wayfair",
+      "name": "Wayfair UK",
+      "category": "general",
+      "uk_site_url": "https://www.wayfair.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/wayfair_logo_with_tagline.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/wayfair/"
+    },
+    {
+      "id": "lakeland",
+      "name": "Lakeland",
+      "category": "general",
+      "uk_site_url": "https://www.lakeland.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-lakeland.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/lakeland/"
+    },
+    {
+      "id": "therange",
+      "name": "The Range",
+      "category": "general",
+      "uk_site_url": "https://www.therange.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-the-range-1658917386.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/the-range/"
+    },
+    {
+      "id": "notonthehighstreet",
+      "name": "Not On The High Street",
+      "category": "general",
+      "uk_site_url": "https://www.notonthehighstreet.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://www.google.com/s2/favicons?domain=notonthehighstreet.com&sz=128",
+      "logo_provenance_page_url": "https://www.notonthehighstreet.com/"
+    },
+    {
+      "id": "robertdyas",
+      "name": "Robert Dyas",
+      "category": "general",
+      "uk_site_url": "https://www.robertdyas.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://www.robertdyas.co.uk/static/version1793656318/frontend/Astound/tprg-robertdyas/en_GB/images/logo.svg",
+      "logo_provenance_page_url": "https://www.robertdyas.co.uk/"
+    },
+    {
+      "id": "bandq",
+      "name": "B&Q",
+      "category": "general",
+      "uk_site_url": "https://www.diy.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-b-and-q.svg.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/b-and-q/"
+    },
+    {
+      "id": "wickes",
+      "name": "Wickes",
+      "category": "general",
+      "uk_site_url": "https://www.wickes.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-wickes-1598517623.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/wickes/"
+    },
+    {
+      "id": "screwfix",
+      "name": "Screwfix",
+      "category": "general",
+      "uk_site_url": "https://www.screwfix.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fe/Screwfix_Logo.png/250px-Screwfix_Logo.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Screwfix"
+    },
+    {
+      "id": "next",
+      "name": "Next",
+      "category": "fashion",
+      "uk_site_url": "https://www.next.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Next_Group_logo.svg/250px-Next_Group_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Next_plc"
+    },
+    {
+      "id": "asos",
+      "name": "ASOS",
+      "category": "fashion",
+      "uk_site_url": "https://www.asos.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-asos-1547804624.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/asos/"
+    },
+    {
+      "id": "uniqlo",
+      "name": "UNIQLO UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.uniqlo.com/uk/en/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-uniqlo.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/uniqlo/"
+    },
+    {
+      "id": "zara",
+      "name": "Zara UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.zara.com/uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/zara-logo-1975-2008.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/zara/"
+    },
+    {
+      "id": "hm",
+      "name": "H&M UK",
+      "category": "fashion",
+      "uk_site_url": "https://www2.hm.com/en_gb/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/h&m.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/handm/"
+    },
+    {
+      "id": "nike",
+      "name": "Nike UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.nike.com/gb/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/250px-Logo_NIKE.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+    },
+    {
+      "id": "jdsports",
+      "name": "JD Sports",
+      "category": "fashion",
+      "uk_site_url": "https://www.jdsports.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-jd-sports.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/jd-sports/"
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.decathlon.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/decathlon-new-2024-vertical8474.jpg",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/decathlon/"
+    },
+    {
+      "id": "sportsdirect",
+      "name": "Sports Direct",
+      "category": "fashion",
+      "uk_site_url": "https://www.sportsdirect.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/sports-direct.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/sports-direct/"
+    },
+    {
+      "id": "clarks",
+      "name": "Clarks UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.clarks.com/en-gb",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-clarks.jpg",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/clarks/"
+    },
+    {
+      "id": "schuh",
+      "name": "schuh",
+      "category": "fashion",
+      "uk_site_url": "https://www.schuh.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/schuh_logo_640x640white-on-black.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/schuh/"
+    },
+    {
+      "id": "office",
+      "name": "OFFICE",
+      "category": "fashion",
+      "uk_site_url": "https://www.office.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-office-shoes.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/office-shoes/"
+    },
+    {
+      "id": "newbalance",
+      "name": "New Balance UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.newbalance.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-new-balance.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/new-balance/"
+    },
+    {
+      "id": "puma",
+      "name": "PUMA UK",
+      "category": "fashion",
+      "uk_site_url": "https://uk.puma.com/uk/en",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-puma-1573745492.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/puma/"
+    },
+    {
+      "id": "asics",
+      "name": "ASICS UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.asics.com/gb/en-gb/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-asics.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/asics/"
+    },
+    {
+      "id": "gymshark",
+      "name": "Gymshark UK",
+      "category": "fashion",
+      "uk_site_url": "https://uk.gymshark.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Gymshark_%28logo%29.svg/250px-Gymshark_%28logo%29.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Gymshark"
+    },
+    {
+      "id": "fatface",
+      "name": "FatFace",
+      "category": "fashion",
+      "uk_site_url": "https://www.fatface.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-fat-face-1598606075.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/fatface/"
+    },
+    {
+      "id": "whitestuff",
+      "name": "White Stuff",
+      "category": "fashion",
+      "uk_site_url": "https://www.whitestuff.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/220519_White_Stuff_Wiki_logo_146x129.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/White_Stuff_Clothing"
+    },
+    {
+      "id": "boden",
+      "name": "Boden",
+      "category": "fashion",
+      "uk_site_url": "https://www.boden.co.uk/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/boden.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/boden/"
+    },
+    {
+      "id": "seasalt",
+      "name": "Seasalt Cornwall",
+      "category": "fashion",
+      "uk_site_url": "https://www.seasaltcornwall.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/seasalt-logo.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/seasalt-cornwall/"
+    },
+    {
+      "id": "reiss",
+      "name": "Reiss",
+      "category": "fashion",
+      "uk_site_url": "https://www.reiss.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/Reiss_Logo_2024.svg/250px-Reiss_Logo_2024.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Reiss_(brand)"
+    },
+    {
+      "id": "riverisland",
+      "name": "River Island",
+      "category": "fashion",
+      "uk_site_url": "https://www.riverisland.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-river-island-1695206336.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/river-island/"
+    },
+    {
+      "id": "newlook",
+      "name": "New Look",
+      "category": "fashion",
+      "uk_site_url": "https://www.newlook.com/uk",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/new-look-2000x2000.jpg",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/new-look/"
+    },
+    {
+      "id": "mountainwarehouse",
+      "name": "Mountain Warehouse",
+      "category": "fashion",
+      "uk_site_url": "https://www.mountainwarehouse.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/mountain-warehouse.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/mountain-warehouse/"
+    },
+    {
+      "id": "cotswoldoutdoor",
+      "name": "Cotswold Outdoor",
+      "category": "fashion",
+      "uk_site_url": "https://www.cotswoldoutdoor.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-cotswold-outdoor-1598971912.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/cotswold-outdoor/"
+    },
+    {
+      "id": "runnersneed",
+      "name": "Runners Need",
+      "category": "fashion",
+      "uk_site_url": "https://www.runnersneed.com/",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-runners-need-1599423920.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/runners-need/"
+    },
+    {
+      "id": "rapha",
+      "name": "Rapha UK",
+      "category": "fashion",
+      "uk_site_url": "https://www.rapha.cc/gb/en",
+      "illustrative_cashback_percent": 4,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d0/Rapha_logo.svg/250px-Rapha_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Rapha_(sportswear)"
+    },
+    {
+      "id": "superdrug",
+      "name": "Superdrug",
+      "category": "beauty",
+      "uk_site_url": "https://www.superdrug.com/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/superdrug_drop_star_logo_blk.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/superdrug/"
+    },
+    {
+      "id": "spacenk",
+      "name": "Space NK",
+      "category": "beauty",
+      "uk_site_url": "https://www.spacenk.com/uk/home",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/imgspacenk_logo_black-1692113611755.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/space-nk/"
+    },
+    {
+      "id": "cultbeauty",
+      "name": "Cult Beauty",
+      "category": "beauty",
+      "uk_site_url": "https://www.cultbeauty.co.uk/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/cult-beauty-logo.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/cult-beauty/"
+    },
+    {
+      "id": "lookfantastic",
+      "name": "LOOKFANTASTIC",
+      "category": "beauty",
+      "uk_site_url": "https://www.lookfantastic.com/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/outlook-awhitele.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/lookfantastic/"
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora UK",
+      "category": "beauty",
+      "uk_site_url": "https://www.sephora.co.uk/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sephora_logo.svg/250px-Sephora_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Sephora"
+    },
+    {
+      "id": "lush",
+      "name": "Lush UK",
+      "category": "beauty",
+      "uk_site_url": "https://www.lush.com/uk/en",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d4/LushCosmetics.svg/250px-LushCosmetics.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Lush_(company)"
+    },
+    {
+      "id": "thebodyshop",
+      "name": "The Body Shop UK",
+      "category": "beauty",
+      "uk_site_url": "https://www.thebodyshop.com/?locale=en_gb",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://www.google.com/s2/favicons?domain=thebodyshop.com&sz=128",
+      "logo_provenance_page_url": "https://www.thebodyshop.com/?locale=en_gb"
+    },
+    {
+      "id": "charlottetilbury",
+      "name": "Charlotte Tilbury UK",
+      "category": "beauty",
+      "uk_site_url": "https://www.charlottetilbury.com/uk",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-charlotte-tilbury.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/charlotte-tilbury/"
+    },
+    {
+      "id": "clarins",
+      "name": "Clarins UK",
+      "category": "beauty",
+      "uk_site_url": "https://www.clarins.co.uk/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-clarins-1598971550.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/clarins/"
+    },
+    {
+      "id": "clinique",
+      "name": "Clinique UK",
+      "category": "beauty",
+      "uk_site_url": "https://www.clinique.co.uk/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-clinique-1580201986.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/clinique/"
+    },
+    {
+      "id": "kiehls",
+      "name": "Kiehl’s UK",
+      "category": "beauty",
+      "uk_site_url": "https://www.kiehls.co.uk/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kiehl%27s_logo.svg/250px-Kiehl%27s_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Kiehl's"
+    },
+    {
+      "id": "jomalone",
+      "name": "Jo Malone London",
+      "category": "beauty",
+      "uk_site_url": "https://www.jomalone.co.uk/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/JoMalone_Logo.jpg",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Jo_Malone_London"
+    },
+    {
+      "id": "moltonbrown",
+      "name": "Molton Brown",
+      "category": "beauty",
+      "uk_site_url": "https://www.moltonbrown.co.uk/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/affiliate-logo-1000x1000-(002).jpg",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/molton-brown/"
+    },
+    {
+      "id": "theperfumeshop",
+      "name": "The Perfume Shop",
+      "category": "beauty",
+      "uk_site_url": "https://www.theperfumeshop.com/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-the-perfume-shop-1692350389.jpg",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/the-perfume-shop/"
+    },
+    {
+      "id": "hollandbarrett",
+      "name": "Holland & Barrett",
+      "category": "beauty",
+      "uk_site_url": "https://www.hollandandbarrett.com/",
+      "illustrative_cashback_percent": 3.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/handb-square-logo-1000x1000.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/holland-and-barrett/"
+    },
+    {
+      "id": "tesco",
+      "name": "Tesco",
+      "category": "food",
+      "uk_site_url": "https://www.tesco.com/groceries/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/tesco.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/tesco-groceries/"
+    },
+    {
+      "id": "sainsburys",
+      "name": "Sainsbury’s",
+      "category": "food",
+      "uk_site_url": "https://www.sainsburys.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/saisnburys.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/sainsburys-groceries/"
+    },
+    {
+      "id": "waitrose",
+      "name": "Waitrose",
+      "category": "food",
+      "uk_site_url": "https://www.waitrose.com/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/waitrose-new-logo-1000x1000.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/waitrose-and-partners/"
+    },
+    {
+      "id": "asda",
+      "name": "Asda",
+      "category": "food",
+      "uk_site_url": "https://www.asda.com/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/asda-groceries.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/asda-groceries/"
+    },
+    {
+      "id": "ocado",
+      "name": "Ocado",
+      "category": "food",
+      "uk_site_url": "https://www.ocado.com/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://www.google.com/s2/favicons?domain=ocado.com&sz=128",
+      "logo_provenance_page_url": "https://www.ocado.com/"
+    },
+    {
+      "id": "morrisons",
+      "name": "Morrisons",
+      "category": "food",
+      "uk_site_url": "https://groceries.morrisons.com/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/82/MorrisonsLogo.svg/250px-MorrisonsLogo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Morrisons"
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "category": "food",
+      "uk_site_url": "https://www.iceland.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Iceland_with_the_The_Food_Warehouse_logo.svg/250px-Iceland_with_the_The_Food_Warehouse_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Iceland_(supermarket)"
+    },
+    {
+      "id": "gousto",
+      "name": "Gousto",
+      "category": "food",
+      "uk_site_url": "https://www.gousto.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-gousto-1599134901.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/gousto/"
+    },
+    {
+      "id": "hellofresh",
+      "name": "HelloFresh UK",
+      "category": "food",
+      "uk_site_url": "https://www.hellofresh.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-hellofresh-1602760527.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/hellofresh/"
+    },
+    {
+      "id": "hotelchocolat",
+      "name": "Hotel Chocolat",
+      "category": "food",
+      "uk_site_url": "https://www.hotelchocolat.com/uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-hotel-chocolat-1599135298.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/hotel-chocolat/"
+    },
+    {
+      "id": "whittard",
+      "name": "Whittard of Chelsea",
+      "category": "food",
+      "uk_site_url": "https://www.whittard.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-whittard-of-chelsea-1599434009.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/whittard-of-chelsea/"
+    },
+    {
+      "id": "bettys",
+      "name": "Bettys",
+      "category": "food",
+      "uk_site_url": "https://www.bettys.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://www.google.com/s2/favicons?domain=bettys.co.uk&sz=128",
+      "logo_provenance_page_url": "https://www.bettys.co.uk/"
+    },
+    {
+      "id": "fortnum",
+      "name": "Fortnum & Mason",
+      "category": "food",
+      "uk_site_url": "https://www.fortnumandmason.com/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-fortnum-and-mason.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/fortnum-and-mason/"
+    },
+    {
+      "id": "abelcole",
+      "name": "Abel & Cole",
+      "category": "food",
+      "uk_site_url": "https://www.abelandcole.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-abel-and-cole-1684249512.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/abel-and-cole/"
+    },
+    {
+      "id": "riverford",
+      "name": "Riverford",
+      "category": "food",
+      "uk_site_url": "https://www.riverford.co.uk/",
+      "illustrative_cashback_percent": 1,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/imgriverfordlogo_1200x1200px-1732544741879.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/riverford/"
+    },
+    {
+      "id": "currys",
+      "name": "Currys",
+      "category": "electronics",
+      "uk_site_url": "https://www.currys.co.uk/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-currys-1633684272.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/currys/"
+    },
+    {
+      "id": "ao",
+      "name": "AO",
+      "category": "electronics",
+      "uk_site_url": "https://ao.com/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a9/AO.com_logo.svg/250px-AO.com_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/AO_World"
+    },
+    {
+      "id": "apple",
+      "name": "Apple UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.apple.com/uk/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/250px-Apple_logo_black.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.samsung.com/uk/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/samsung.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/samsung/"
+    },
+    {
+      "id": "dell",
+      "name": "Dell UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.dell.com/en-uk",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/dell.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/dell-technologies-uk/"
+    },
+    {
+      "id": "lenovo",
+      "name": "Lenovo UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.lenovo.com/gb/en/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-lenovo-1620116440.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/lenovo/"
+    },
+    {
+      "id": "hp",
+      "name": "HP UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.hp.com/gb-en/shop/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/hp-logo.jpg",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/hp/"
+    },
+    {
+      "id": "richersounds",
+      "name": "Richer Sounds",
+      "category": "electronics",
+      "uk_site_url": "https://www.richersounds.com/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-richer-sounds-1598518410.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/richer-sounds/"
+    },
+    {
+      "id": "scan",
+      "name": "Scan Computers",
+      "category": "electronics",
+      "uk_site_url": "https://www.scan.co.uk/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-scan-computers-1599424061.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/scan-computers/"
+    },
+    {
+      "id": "overclockers",
+      "name": "Overclockers UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.overclockers.co.uk/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-overclockers-1653919118.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/overclockers/"
+    },
+    {
+      "id": "dyson",
+      "name": "Dyson UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.dyson.co.uk/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-dyson.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/dyson/"
+    },
+    {
+      "id": "shark",
+      "name": "SharkNinja UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.sharkninja.co.uk/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/sharkninja_logo.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/sharkninja/"
+    },
+    {
+      "id": "wex",
+      "name": "Wex Photo Video",
+      "category": "electronics",
+      "uk_site_url": "https://www.wexphotovideo.com/",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-wex-photographic-1581515737.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/wex-photo-video/"
+    },
+    {
+      "id": "logitech",
+      "name": "Logitech UK",
+      "category": "electronics",
+      "uk_site_url": "https://www.logitech.com/en-gb",
+      "illustrative_cashback_percent": 1.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-logitech-1678891850.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/logitech/"
+    },
+    {
+      "id": "waterstones",
+      "name": "Waterstones",
+      "category": "books",
+      "uk_site_url": "https://www.waterstones.com/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/86113-waterstones-m-logo-.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/waterstones/"
+    },
+    {
+      "id": "blackwells",
+      "name": "Blackwell’s",
+      "category": "books",
+      "uk_site_url": "https://blackwells.co.uk/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/48/Blackwell%27s_logo.jpg/250px-Blackwell%27s_logo.jpg",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Blackwell's"
+    },
+    {
+      "id": "foyles",
+      "name": "Foyles",
+      "category": "books",
+      "uk_site_url": "https://www.foyles.co.uk/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Foyles_logo.png/250px-Foyles_logo.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Foyles"
+    },
+    {
+      "id": "bookshop",
+      "name": "Bookshop.org UK",
+      "category": "books",
+      "uk_site_url": "https://uk.bookshop.org/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Bookshop_dot_org_logo.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Bookshop.org"
+    },
+    {
+      "id": "worldofbooks",
+      "name": "World of Books",
+      "category": "books",
+      "uk_site_url": "https://www.worldofbooks.com/en-gb",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/world_of_books_logo_360x177.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/world-of-books-sell-your-books/"
+    },
+    {
+      "id": "lrbbookshop",
+      "name": "London Review Bookshop",
+      "category": "books",
+      "uk_site_url": "https://www.londonreviewbookshop.co.uk/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://www.londonreviewbookshop.co.uk/",
+      "logo_provenance_page_url": "https://www.londonreviewbookshop.co.uk/"
+    },
+    {
+      "id": "daunt",
+      "name": "Daunt Books",
+      "category": "books",
+      "uk_site_url": "https://dauntbooks.co.uk/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://dauntbooks.co.uk/wp-content/themes/winston/images/dev-images/db-logo_alt_250x250.jpg",
+      "logo_provenance_page_url": "https://dauntbooks.co.uk/"
+    },
+    {
+      "id": "bloomsbury",
+      "name": "Bloomsbury UK",
+      "category": "books",
+      "uk_site_url": "https://www.bloomsbury.com/uk/",
+      "illustrative_cashback_percent": 3,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bloomsbury_wordmark.svg/330px-Bloomsbury_wordmark.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Bloomsbury_Publishing"
+    },
+    {
+      "id": "trainline",
+      "name": "Trainline UK",
+      "category": "travel",
+      "uk_site_url": "https://www.thetrainline.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/trainline.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/trainline/"
+    },
+    {
+      "id": "nationalexpress",
+      "name": "National Express",
+      "category": "travel",
+      "uk_site_url": "https://www.nationalexpress.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/image-20241008-125117.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/national-express/"
+    },
+    {
+      "id": "eurostar",
+      "name": "Eurostar UK",
+      "category": "travel",
+      "uk_site_url": "https://www.eurostar.com/uk-en",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/eurostar-logo-png_seeklogo-617259.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/eurostar/"
+    },
+    {
+      "id": "britishairways",
+      "name": "British Airways",
+      "category": "travel",
+      "uk_site_url": "https://www.britishairways.com/en-gb/home",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/british-airways.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/british-airways/"
+    },
+    {
+      "id": "easyjet",
+      "name": "easyJet UK",
+      "category": "travel",
+      "uk_site_url": "https://www.easyjet.com/en",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/EasyJet_logo.svg/250px-EasyJet_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/EasyJet"
+    },
+    {
+      "id": "jet2",
+      "name": "Jet2",
+      "category": "travel",
+      "uk_site_url": "https://www.jet2.com/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jet2Logo.svg/250px-Jet2Logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Jet2.com"
+    },
+    {
+      "id": "premierinn",
+      "name": "Premier Inn",
+      "category": "travel",
+      "uk_site_url": "https://www.premierinn.com/gb/en/home.html",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/a8007-p-inn-m-logo.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/premier-inn/"
+    },
+    {
+      "id": "travelodge",
+      "name": "Travelodge",
+      "category": "travel",
+      "uk_site_url": "https://www.travelodge.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-travelodge-1598518554.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/travelodge/"
+    },
+    {
+      "id": "hoseasons",
+      "name": "Hoseasons",
+      "category": "travel",
+      "uk_site_url": "https://www.hoseasons.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-hoseasons.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/hoseasons/"
+    },
+    {
+      "id": "tui",
+      "name": "TUI UK",
+      "category": "travel",
+      "uk_site_url": "https://www.tui.co.uk/",
+      "illustrative_cashback_percent": 2,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/tui.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/tui/"
+    },
+    {
+      "id": "petsathome",
+      "name": "Pets at Home",
+      "category": "other",
+      "uk_site_url": "https://www.petsathome.com/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/pets-at-home.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/pets-at-home/"
+    },
+    {
+      "id": "zooplus",
+      "name": "zooplus UK",
+      "category": "other",
+      "uk_site_url": "https://www.zooplus.co.uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-zooplus-1599433471.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/zooplus/"
+    },
+    {
+      "id": "hobbycraft",
+      "name": "Hobbycraft",
+      "category": "other",
+      "uk_site_url": "https://www.hobbycraft.co.uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-hobbycraft.jpg",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/hobbycraft/"
+    },
+    {
+      "id": "cassart",
+      "name": "Cass Art",
+      "category": "other",
+      "uk_site_url": "https://www.cassart.co.uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-cass-art-1598970859.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/cass-art/"
+    },
+    {
+      "id": "theworks",
+      "name": "The Works",
+      "category": "other",
+      "uk_site_url": "https://www.theworks.co.uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e0/The_Works_logo.svg/250px-The_Works_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/The_Works_(retailer)"
+    },
+    {
+      "id": "ryman",
+      "name": "Ryman",
+      "category": "other",
+      "uk_site_url": "https://www.ryman.co.uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-ryman-1536052248.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/ryman/"
+    },
+    {
+      "id": "moonpig",
+      "name": "Moonpig UK",
+      "category": "other",
+      "uk_site_url": "https://www.moonpig.com/uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-moonpig-1528364145.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/moonpig/"
+    },
+    {
+      "id": "funkypigeon",
+      "name": "Funky Pigeon",
+      "category": "other",
+      "uk_site_url": "https://www.funkypigeon.com/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://www.google.com/s2/favicons?domain=funkypigeon.com&sz=128",
+      "logo_provenance_page_url": "https://www.funkypigeon.com/"
+    },
+    {
+      "id": "bloomandwild",
+      "name": "Bloom & Wild",
+      "category": "other",
+      "uk_site_url": "https://www.bloomandwild.com/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-bloom-and-wild-1611592493.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/bloom-and-wild/"
+    },
+    {
+      "id": "interflora",
+      "name": "Interflora UK",
+      "category": "other",
+      "uk_site_url": "https://www.interflora.co.uk/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/fcd15-interflora.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/interflora/"
+    },
+    {
+      "id": "entertainer",
+      "name": "The Entertainer",
+      "category": "other",
+      "uk_site_url": "https://www.thetoyshop.com/",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/The_Entertainer.png/250px-The_Entertainer.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/The_Entertainer_(retailer)"
+    },
+    {
+      "id": "lego",
+      "name": "LEGO UK",
+      "category": "other",
+      "uk_site_url": "https://www.lego.com/en-gb",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://images.easyfundraising.org.uk/retailer/cropped/logo-lego-1598518265.png",
+      "logo_provenance_page_url": "https://www.easyfundraising.org.uk/retailer/lego/"
+    },
+    {
+      "id": "smyths",
+      "name": "Smyths Toys UK",
+      "category": "other",
+      "uk_site_url": "https://www.smythstoys.com/uk/en-gb",
+      "illustrative_cashback_percent": 2.5,
+      "logo_source_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/Smyths_logo.svg/250px-Smyths_logo.svg.png",
+      "logo_provenance_page_url": "https://en.wikipedia.org/wiki/Smyths"
+    }
+  ],
+  "departments": {
+    "adidas": [
+      {
+        "index": 0,
+        "name": "Running",
+        "department_url": "https://www.adidas.co.uk/running",
+        "illustrative_cashback_percent": 4,
+        "photo_source_url": "https://www.adidas.co.uk/running",
+        "photo_credit": "adidas UK",
+        "photo_alt": "Two runners in adidas sportswear pass a brick wall."
+      },
+      {
+        "index": 1,
+        "name": "Trainers",
+        "department_url": "https://www.adidas.co.uk/shoes",
+        "illustrative_cashback_percent": 4,
+        "photo_source_url": "https://www.adidas.co.uk/campus-00s-shoes/HQ8708.html",
+        "photo_credit": "adidas UK",
+        "photo_alt": "Black adidas Campus 00s trainers with white stripes and a gum sole."
+      },
+      {
+        "index": 2,
+        "name": "Football",
+        "department_url": "https://www.adidas.co.uk/football",
+        "illustrative_cashback_percent": 3,
+        "photo_source_url": "https://www.adidas.co.uk/football",
+        "photo_credit": "adidas UK",
+        "photo_alt": "Two adidas UEFA Champions League footballs against a purple backdrop."
+      },
+      {
+        "index": 3,
+        "name": "Gym & Training",
+        "department_url": "https://www.adidas.co.uk/gym_training",
+        "illustrative_cashback_percent": 3.5,
+        "photo_source_url": "https://www.adidas.co.uk/gym_training",
+        "photo_credit": "adidas UK",
+        "photo_alt": "Athletes training with a weighted sled in an adidas gym campaign."
+      },
+      {
+        "index": 4,
+        "name": "Outdoor",
+        "department_url": "https://www.adidas.co.uk/outdoor",
+        "illustrative_cashback_percent": 3,
+        "photo_source_url": "https://www.adidas.co.uk/outdoor",
+        "photo_credit": "adidas UK",
+        "photo_alt": "A hiker with a bright backpack crosses a rocky hillside."
+      },
+      {
+        "index": 5,
+        "name": "Clothing",
+        "department_url": "https://www.adidas.co.uk/clothing",
+        "illustrative_cashback_percent": 4,
+        "photo_source_url": "https://www.adidas.co.uk/3-stripes-t-shirt/KE3536.html",
+        "photo_credit": "adidas UK",
+        "photo_alt": "A model wears a navy adidas 3-Stripes T-shirt."
+      },
+      {
+        "index": 6,
+        "name": "Bags",
+        "department_url": "https://www.adidas.co.uk/bags",
+        "illustrative_cashback_percent": 3,
+        "photo_source_url": "https://www.adidas.co.uk/cl-backpack-washed-effect/KC8647.html",
+        "photo_credit": "adidas UK",
+        "photo_alt": "A blue adidas backpack with a zipped front pocket."
+      }
+    ],
+    "amazon": [
+      {
+        "index": 0,
+        "name": "Books",
+        "department_url": "https://www.amazon.co.uk/s?i=stripbooks",
+        "illustrative_cashback_percent": 2,
+        "photo_source_url": "https://unsplash.com/photos/a-stack-of-books-sitting-on-top-of-a-shelf-WU9XMlJSu74",
+        "photo_credit": "Sugam Yadav / Unsplash",
+        "photo_alt": "Books stacked on a white shelf in warm sunlight."
+      },
+      {
+        "index": 1,
+        "name": "Electronics",
+        "department_url": "https://www.amazon.co.uk/s?i=electronics",
+        "illustrative_cashback_percent": 1,
+        "photo_source_url": "https://unsplash.com/photos/a-pair-of-headphones-sitting-on-top-of-a-wooden-table-MYzvOYor8Qw",
+        "photo_credit": "Paul Esch-Laurent / Unsplash",
+        "photo_alt": "Black wireless headphones resting on a wooden surface."
+      },
+      {
+        "index": 2,
+        "name": "Home & Kitchen",
+        "department_url": "https://www.amazon.co.uk/s?i=kitchen",
+        "illustrative_cashback_percent": 2,
+        "photo_source_url": "https://unsplash.com/photos/three-wooden-spoons-and-a-whisk-on-a-table-x-zSJkq8BTw",
+        "photo_credit": "Maria Kovalets / Unsplash",
+        "photo_alt": "Wooden spoons, eggs and a whisk arranged on a tea towel."
+      },
+      {
+        "index": 3,
+        "name": "Beauty",
+        "department_url": "https://www.amazon.co.uk/s?i=beauty",
+        "illustrative_cashback_percent": 2,
+        "photo_source_url": "https://unsplash.com/photos/assorted-cosmetic-products-K4vGUuX1jtQ",
+        "photo_credit": "Annie Spratt / Unsplash",
+        "photo_alt": "Make-up, brushes and a compact arranged on a pink surface."
+      },
+      {
+        "index": 4,
+        "name": "Sports",
+        "department_url": "https://www.amazon.co.uk/s?i=sports",
+        "illustrative_cashback_percent": 1.5,
+        "photo_source_url": "https://unsplash.com/photos/a-basket-full-of-green-tennis-balls-and-a-racket-2pLgY5kOK1Y",
+        "photo_credit": "Mario Gogh / Unsplash",
+        "photo_alt": "Bright tennis balls filling a wire basket."
+      },
+      {
+        "index": 5,
+        "name": "Garden",
+        "department_url": "https://www.amazon.co.uk/s?i=outdoor",
+        "illustrative_cashback_percent": 1.5,
+        "photo_source_url": "https://unsplash.com/photos/a-garden-area-with-potted-plants-and-a-watering-can-joOMt-YMgaY",
+        "photo_credit": "Matthew Halmshaw / Unsplash",
+        "photo_alt": "A green watering can beside a terracotta pot and foliage."
+      },
+      {
+        "index": 6,
+        "name": "Fashion",
+        "department_url": "https://www.amazon.co.uk/s?i=fashion",
+        "illustrative_cashback_percent": 2,
+        "photo_source_url": "https://unsplash.com/photos/a-bunch-of-colorful-shirts-hanging-on-a-rack-cuq-_xb6h_g",
+        "photo_credit": "Greg Rosenke / Unsplash",
+        "photo_alt": "Colourful T-shirts hang together on a clothes rail."
+      },
+      {
+        "index": 7,
+        "name": "Luggage",
+        "department_url": "https://www.amazon.co.uk/s?i=luggage",
+        "illustrative_cashback_percent": 1.5,
+        "photo_source_url": "https://unsplash.com/photos/a-yellow-piece-of-luggage-sitting-on-top-of-a-tiled-floor-Ph5RMm9lywc",
+        "photo_credit": "Anastasiia Nelen / Unsplash",
+        "photo_alt": "A bright yellow suitcase stands on a station platform."
+      }
+    ]
+  },
+  "charity_projects": [
+    {
+      "id": "foodcycle",
+      "charity": "FoodCycle",
+      "title": "Community meals",
+      "category": "Food & community",
+      "area": "England and Wales",
+      "description": "Local volunteers turn surplus food into free vegetarian meals that neighbours can share.",
+      "official_project_url": "https://foodcycle.org.uk/Community-Meals/",
+      "photo_provenance_page_url": "https://foodcycle.org.uk/Community-Meals/",
+      "reported_output": {
+        "figure": "177,062",
+        "context": "community meals served in 2025",
+        "source_url": "https://erqmmfyzvm2.exactdn.com/wp-content/uploads/2026/03/18171401/FoodCycle_Impact_Report_2025_FINAL.pdf"
+      },
+      "participant_outcome": {
+        "description": "73% of guests surveyed said they felt less lonely. This is feedback from people who attended.",
+        "source_url": "https://foodcycle.org.uk/who-we-are/foodcycles-impact/"
+      },
+      "financial_record": {
+        "figure": "£84,831",
+        "context": "spent in 2025 from a National Lottery grant for specific community meal projects.",
+        "source_url": "https://register-of-charities.charitycommission.gov.uk/en/constituency-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A18697697&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=4049333&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized",
+        "scope": "Specific project grant"
+      },
+      "evidence_gap": "A receipt and allocation record would be needed to trace an individual gift to a particular meal.",
+      "project_characteristics": {
+        "purpose": [
+          "food access",
+          "food waste"
+        ],
+        "activity": [
+          "shared meals",
+          "food rescue"
+        ],
+        "people_reached": [
+          "community members"
+        ],
+        "delivery_setting": [
+          "local venues",
+          "volunteers"
+        ]
+      },
+      "overseas_peer": {
+        "id": "ozharvest",
+        "name": "Refettorio OzHarvest Sydney",
+        "country": "Australia",
+        "description": "OzHarvest chefs cook vegetarian lunches from rescued food and volunteers welcome guests in a Sydney restaurant.",
+        "source_url": "https://www.ozharvest.org/refettorio-ozharvest-sydney/",
+        "characteristics": {
+          "purpose": [
+            "food access",
+            "food waste"
+          ],
+          "activity": [
+            "shared meals",
+            "food rescue"
+          ],
+          "people_reached": [
+            "community members"
+          ],
+          "delivery_setting": [
+            "local venues",
+            "volunteers",
+            "professional chefs"
+          ]
+        }
+      }
+    },
+    {
+      "id": "booktrust",
+      "charity": "BookTrust",
+      "title": "Bookstart Baby",
+      "category": "Early years reading",
+      "area": "England, Wales and Northern Ireland",
+      "description": "Families receive a free book pack to share stories with their baby during the first year.",
+      "official_project_url": "https://www.booktrust.org.uk/how-we-help/programmes/bookstart-baby/",
+      "photo_provenance_page_url": "https://www.booktrust.org.uk/how-we-help/programmes/bookstart-baby/",
+      "reported_output": {
+        "figure": "568,000",
+        "context": "babies reached by Bookstart Baby in 2025/26",
+        "source_url": "https://www.booktrust.org.uk/resources/find-resources/bookstart-impact-report/"
+      },
+      "participant_outcome": {
+        "description": "In the 2024/25 survey of 623 families, 78% agreed that the pack prompted them to share stories more often.",
+        "source_url": "https://www.booktrust.org.uk/how-we-help/programmes/bookstart-baby/"
+      },
+      "financial_record": {
+        "figure": "£12.53m",
+        "context": "total expenditure across BookTrust in 2024/25. Its accounts break expenditure down by strategic objective.",
+        "source_url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/313343/accounts-and-annual-returns",
+        "scope": "Whole charity"
+      },
+      "evidence_gap": "Bookstart Baby expenditure and the number of packs attributable to one contribution would require separate records.",
+      "project_characteristics": {
+        "purpose": [
+          "early literacy"
+        ],
+        "activity": [
+          "book gifting",
+          "reading guidance"
+        ],
+        "people_reached": [
+          "babies",
+          "parents"
+        ],
+        "delivery_setting": [
+          "health services",
+          "libraries"
+        ]
+      },
+      "overseas_peer": {
+        "id": "reachoutandread",
+        "name": "Reach Out and Read",
+        "country": "United States",
+        "description": "Clinicians give books and demonstrate shared reading at regular health visits from birth to age five.",
+        "source_url": "https://reachoutandread.org/books/",
+        "characteristics": {
+          "purpose": [
+            "early literacy"
+          ],
+          "activity": [
+            "book gifting",
+            "reading guidance"
+          ],
+          "people_reached": [
+            "babies",
+            "parents",
+            "preschool children"
+          ],
+          "delivery_setting": [
+            "health services"
+          ]
+        }
+      }
+    },
+    {
+      "id": "woodlandtrust",
+      "charity": "Woodland Trust",
+      "title": "Free trees for schools and communities",
+      "category": "Nature & woodland",
+      "area": "England, Scotland and Wales",
+      "description": "Schools and community groups can apply for free native saplings to plant in their neighbourhood.",
+      "official_project_url": "https://www.woodlandtrust.org.uk/plant-trees/schools-and-communities/",
+      "photo_provenance_page_url": "https://www.hartsfield.herts.sch.uk/news/?nid=2&pid=42&storyid=296",
+      "reported_output": {
+        "figure": "1,046,790",
+        "context": "free trees distributed to schools and community groups in 2024/25",
+        "source_url": "https://www.woodlandtrust.org.uk/media/bvdedeju/woodland-trust-report-and-accounts-2024-2025.pdf"
+      },
+      "financial_record": {
+        "figure": "£61.3m",
+        "context": "spent on all charitable activities in 2024/25, including work well beyond the free tree scheme.",
+        "source_url": "https://www.woodlandtrust.org.uk/media/bvdedeju/woodland-trust-report-and-accounts-2024-2025.pdf",
+        "scope": "Whole charity"
+      },
+      "evidence_gap": "A delivery count answers how many saplings were distributed. Survival rates, site conditions and monitoring periods would be needed to estimate carbon stored.",
+      "project_characteristics": {
+        "purpose": [
+          "woodland",
+          "biodiversity"
+        ],
+        "activity": [
+          "sapling distribution",
+          "tree planting"
+        ],
+        "people_reached": [
+          "schools",
+          "community groups"
+        ],
+        "delivery_setting": [
+          "school grounds",
+          "community spaces"
+        ]
+      },
+      "overseas_peer": {
+        "id": "treeday",
+        "name": "National Tree Day",
+        "country": "Ireland",
+        "description": "The Tree Council of Ireland offers native saplings to primary schools as part of its annual tree education programme.",
+        "source_url": "https://www.treecouncil.ie/national-tree-day",
+        "characteristics": {
+          "purpose": [
+            "woodland",
+            "biodiversity"
+          ],
+          "activity": [
+            "sapling distribution",
+            "tree planting"
+          ],
+          "people_reached": [
+            "schools"
+          ],
+          "delivery_setting": [
+            "school grounds"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shelter",
+      "charity": "Shelter",
+      "title": "Emergency housing helpline",
+      "category": "Housing & homelessness",
+      "area": "England",
+      "description": "Shelter’s free helpline gives housing advice to people in England who are homeless or at risk of losing their home.",
+      "official_project_url": "https://england.shelter.org.uk/get_help/helpline",
+      "photo_provenance_page_url": "https://england.shelter.org.uk/get_help/helpline",
+      "reported_output": {
+        "figure": "16,721",
+        "context": "households supported by the emergency helpline in England in 2024/25",
+        "source_url": "https://assets.ctfassets.net/6sqqfrl11sfj/r1JtyOWaucM7aag7zxQeB/5d4fd85719801d933f781927632fe29f/Shelter_Annual_Report_2425.pdf"
+      },
+      "financial_record": {
+        "figure": "£6.276m",
+        "context": "spent on telephone and online advice services in 2024/25. The category includes services beyond the England emergency line.",
+        "source_url": "https://assets.ctfassets.net/6sqqfrl11sfj/r1JtyOWaucM7aag7zxQeB/5d4fd85719801d933f781927632fe29f/Shelter_Annual_Report_2425.pdf",
+        "scope": "Service category"
+      },
+      "evidence_gap": "The helpline count records advice given. Housing stability after the call would need a separate follow-up measure.",
+      "project_characteristics": {
+        "purpose": [
+          "housing security"
+        ],
+        "activity": [
+          "advice",
+          "homelessness prevention"
+        ],
+        "people_reached": [
+          "tenants",
+          "people without housing"
+        ],
+        "delivery_setting": [
+          "telephone"
+        ]
+      },
+      "overseas_peer": {
+        "id": "threshold",
+        "name": "Threshold tenancy advice",
+        "country": "Ireland",
+        "description": "Threshold offers free, confidential advice to renters at risk of losing their homes through its national helpline.",
+        "source_url": "https://threshold.ie/-get-help/",
+        "characteristics": {
+          "purpose": [
+            "housing security"
+          ],
+          "activity": [
+            "advice",
+            "homelessness prevention"
+          ],
+          "people_reached": [
+            "tenants"
+          ],
+          "delivery_setting": [
+            "telephone",
+            "online contact"
+          ]
+        }
+      }
+    },
+    {
+      "id": "youngminds",
+      "charity": "YoungMinds",
+      "title": "Parents Helpline",
+      "category": "Youth mental health",
+      "area": "United Kingdom",
+      "description": "Parents and main carers can talk through worries about a young person’s mental health with a trained adviser.",
+      "official_project_url": "https://www.youngminds.org.uk/parents-helpline/",
+      "photo_provenance_page_url": "https://www.youngminds.org.uk/parents-helpline/",
+      "reported_output": {
+        "figure": "11,913",
+        "context": "parents and carers supported through the helpline in 2024/25, as reported by YoungMinds",
+        "source_url": "https://www.youngminds.org.uk/media/brbbrwqe/annual-reports-and-accounts-2024-25.pdf"
+      },
+      "participant_outcome": {
+        "description": "In monthly surveys, 85% of respondents said they felt more confident supporting their child after helpline contact.",
+        "source_url": "https://www.youngminds.org.uk/media/brbbrwqe/annual-reports-and-accounts-2024-25.pdf"
+      },
+      "financial_record": {
+        "figure": "£1.7m",
+        "context": "allocated to parents’ services in 2024/25. This covers a wider set of activities than helpline calls.",
+        "source_url": "https://www.youngminds.org.uk/media/brbbrwqe/annual-reports-and-accounts-2024-25.pdf",
+        "scope": "Service category"
+      },
+      "evidence_gap": "Carer feedback gives one perspective. Sustained benefits for young people need separate follow-up.",
+      "project_characteristics": {
+        "purpose": [
+          "youth mental health"
+        ],
+        "activity": [
+          "advice",
+          "signposting"
+        ],
+        "people_reached": [
+          "parents",
+          "carers"
+        ],
+        "delivery_setting": [
+          "telephone",
+          "online contact"
+        ]
+      },
+      "overseas_peer": {
+        "id": "reachout",
+        "name": "ReachOut one-on-one support",
+        "country": "Australia",
+        "description": "Professional family coaches offer parents and carers of teenagers individual support to plan their next steps.",
+        "source_url": "https://www.medicarementalhealth.gov.au/service/parents-one-on-one-support-15607",
+        "characteristics": {
+          "purpose": [
+            "youth mental health"
+          ],
+          "activity": [
+            "advice",
+            "coaching"
+          ],
+          "people_reached": [
+            "parents",
+            "carers"
+          ],
+          "delivery_setting": [
+            "telephone",
+            "online contact"
+          ]
+        }
+      }
+    },
+    {
+      "id": "catch22",
+      "charity": "Catch22",
+      "title": "The Hive",
+      "category": "Youth opportunities",
+      "area": "Camden, London",
+      "description": "At The Hive, 16–24-year-olds connected to Camden can meet friends, join free workshops and get help with wellbeing or work.",
+      "official_project_url": "https://www.catch-22.org.uk/find-services/the-hive/",
+      "photo_provenance_page_url": "https://www.catch-22.org.uk/find-services/the-hive/",
+      "reported_output": {
+        "figure": "1,173",
+        "context": "individual young people who made 5,921 visits to The Hive in 2024/25, according to Camden Council",
+        "source_url": "https://www.camden.gov.uk/documents/d/guest/camden-children-and-young-people-health-needs-assessment-24-25"
+      },
+      "participant_outcome": {
+        "description": "In 2023/24, Catch22 recorded progress towards personal goals for 67% of the young people receiving one-to-one support at The Hive.",
+        "source_url": "https://www.catch-22.org.uk/resources/young-people-and-families-annual-report-2023-2024/"
+      },
+      "financial_record": {
+        "figure": "£15.179m",
+        "context": "spent across Catch22’s young people, families and communities services in the year to 31 August 2025. Its accounts list this service category on page 43.",
+        "source_url": "https://find-and-update.company-information.service.gov.uk/company/06577534/filing-history/MzUyNDk0OTE5MWFkaXF6a2N4/document",
+        "scope": "Service category"
+      },
+      "evidence_gap": "The published spending covers several programmes. A budget for The Hive and follow-up with its participants would help explain the cost and lasting effect of mentoring.",
+      "project_characteristics": {
+        "purpose": [
+          "youth mental health",
+          "youth employment"
+        ],
+        "activity": [
+          "one-to-one support",
+          "employment guidance",
+          "group workshops"
+        ],
+        "people_reached": [
+          "young people"
+        ],
+        "delivery_setting": [
+          "youth centres"
+        ]
+      },
+      "overseas_peer": {
+        "id": "foundrybc",
+        "name": "Foundry BC",
+        "country": "Canada",
+        "description": "Young people aged 12–24 in British Columbia can drop in at a Foundry centre for wellbeing support. Its work and education programme also offers individual employment guidance to eligible young people.",
+        "source_url": "https://foundrybc.ca/about-foundry-services/",
+        "characteristics": {
+          "purpose": [
+            "youth mental health",
+            "youth employment"
+          ],
+          "activity": [
+            "one-to-one support",
+            "employment guidance"
+          ],
+          "people_reached": [
+            "young people",
+            "families"
+          ],
+          "delivery_setting": [
+            "youth centres",
+            "online contact"
+          ]
+        }
+      }
+    }
+  ],
+  "community_groups": [
+    {
+      "id": "the-hive-camden",
+      "name": "The Hive Social Hub",
+      "organiser": "Catch22",
+      "description": "A place for 16–24-year-olds with a connection to Camden to meet, try workshops and spend time together.",
+      "official_group_url": "https://www.catch-22.org.uk/find-services/the-hive/",
+      "logo_owner": "The Hive"
+    },
+    {
+      "id": "foodcycle-hackney",
+      "name": "FoodCycle London Hackney",
+      "organiser": "FoodCycle",
+      "description": "Meet neighbours over a community meal in Hackney, or help the local team cook, collect food or welcome guests.",
+      "official_group_url": "https://foodcycle.org.uk/location/foodcycle-hackney/",
+      "logo_owner": "FoodCycle"
+    },
+    {
+      "id": "woodland-trust-volunteers",
+      "name": "Woodland Trust volunteers",
+      "organiser": "Woodland Trust",
+      "description": "Find a woodland volunteering group near you or contribute wildlife observations to a citizen science project.",
+      "official_group_url": "https://www.woodlandtrust.org.uk/support-us/act/volunteer-with-us/",
+      "logo_owner": "Woodland Trust"
+    },
+    {
+      "id": "youngminds-activists",
+      "name": "YoungMinds Activists",
+      "organiser": "YoungMinds",
+      "description": "Young people work together to design and run a campaign about youth mental health.",
+      "official_group_url": "https://www.youngminds.org.uk/support-us/join-the-movement/become-a-youngminds-activist/",
+      "logo_owner": "YoungMinds"
+    },
+    {
+      "id": "shelter-community-organising",
+      "name": "Shelter community organising",
+      "organiser": "Shelter",
+      "description": "Find local campaigning groups working on renters’ rights and housing in cities across England.",
+      "official_group_url": "https://england.shelter.org.uk/support_us/campaigns/community_organising",
+      "logo_owner": "Shelter"
+    }
+  ],
+  "official_appeals": [
+    {
+      "id": "catch22-drawing-the-line",
+      "title": "Drawing the Line",
+      "organiser": "Catch22",
+      "description": "Help children affected by criminal exploitation reach safety and get specialist support as they recover.",
+      "official_appeal_url": "https://www.catch-22.org.uk/about-us/our-campaigns/drawing-the-line/donate/"
+    },
+    {
+      "id": "woodland-trust-woodland-creation",
+      "title": "Woodland creation appeal",
+      "organiser": "Woodland Trust",
+      "description": "Support the creation of native woods where wildlife can find shelter and move between habitats.",
+      "official_appeal_url": "https://www.woodlandtrust.org.uk/support-us/give/appeals/woodland-creation/"
+    },
+    {
+      "id": "booktrust-friend",
+      "title": "Become a BookTrust Friend",
+      "organiser": "BookTrust",
+      "description": "Give monthly to help families read together, from sharing a baby’s first book to joining storytime at their local library.",
+      "official_appeal_url": "https://www.booktrust.org.uk/support-us/become-a-friend/"
+    }
+  ],
+  "example_fundraisers": [
+    {
+      "id": "template-pantry",
+      "title": "Oxford student pantry",
+      "category": "Food & community",
+      "location": "Oxford",
+      "example_group_name": "Student pantry group",
+      "illustrative_goal_gbp": 350,
+      "description": "Set up a student-run pantry shelf for anyone who needs a meal between classes. The first round would cover cupboard staples, reusable storage tubs and labels.",
+      "in_kind_action": "Offer a weekly collection slot or help run a pantry shift.",
+      "photo_context": "Illustrative photography for a fictional project template.",
+      "photo_source_url": "https://unsplash.com/photos/reusable-shopping-bags-filled-with-food-NFoerQuvzrs",
+      "photo_credit": "Nico Smit / Unsplash",
+      "photo_alt": "Reusable bags filled with groceries for a food donation drive."
+    },
+    {
+      "id": "template-garden",
+      "title": "A pollinator patch for the neighbourhood",
+      "category": "Environment",
+      "location": "Leeds",
+      "example_group_name": "Neighbourhood growing group",
+      "illustrative_goal_gbp": 240,
+      "description": "Turn a shared corner into a pollinator garden. The group would buy native seed, peat-free compost and basic hand tools, then look after the patch together.",
+      "in_kind_action": "Bring a spare hand trowel or join the planting morning.",
+      "photo_context": "Illustrative photography for a fictional project template.",
+      "photo_source_url": "https://unsplash.com/photos/black-and-yellow-bumblebee-perch-on-a-purple-flower-vhRwpRRQbd0",
+      "photo_credit": "Sandy Millar / Unsplash",
+      "photo_alt": "A bumblebee feeds on purple flowers."
+    }
+  ]
+}

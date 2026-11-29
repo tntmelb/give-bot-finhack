@@ -271,8 +271,12 @@
     const matchedAmount = amounts.includes(r.pounds);
     const namesProject = namesProjectScope(claim,title(org));
     const broaderScope = /\b(?:across|wider|broader|all charitable|whole charity|whole organisation|includes other|including other|several programmes|multiple programmes)\b/i.test(claim);
-    const scopeQuestion = matchedAmount && !r.grant && namesProject && !broaderScope;
-    const headline = scopeQuestion ? "Check whether the amount belongs to this project"
+    const exclusive = /\b(?:alone|solely|exclusively|only on|just on|entirely on)\b/i.test(claim);
+    const scopeQuestion = matchedAmount && !r.grant && namesProject && (exclusive || !broaderScope);
+    const lower = claim.toLocaleLowerCase("en-GB");
+    const otherOrg = !lower.includes(org.name.toLocaleLowerCase("en-GB")) && window.WE_ORGS.find(o => o.id!==org.id && lower.includes(o.name.toLocaleLowerCase("en-GB")));
+    const headline = otherOrg ? "The claim names a different organisation"
+      : scopeQuestion ? "Check whether the amount belongs to this project"
       : hasAmount && !matchedAmount ? "Amount differs from the selected record"
       : hasPeriod && !samePeriod ? "Check the reporting period"
       : matchedAmount && samePeriod && financialSource ? "Amount, period and financial source match"
@@ -282,6 +286,7 @@
       ["Source link",sourceMessage],
       ["Spending details",hasAmount&&hasPeriod?"A GBP amount and a year are present. Check both against the accounts line and the stated funding scope.":("Add "+(!hasAmount&&!hasPeriod?"a GBP amount and a reporting year":!hasAmount?"a GBP amount":"a reporting year")+" to make the claim easier to trace.")]
     ];
+    if (otherOrg) messages.push(["Organisation", "The claim names "+otherOrg.name+". The financial reference belongs to "+org.name+". Select the matching project or correct the claim."]);
     messages.push(["Spending scope", scopeQuestion
       ? "The claim names this specific project. The reference covers a broader "+r.scope.toLowerCase()+" total. A project breakdown is needed to support that allocation."
       : "The financial source covers "+r.scope.toLowerCase()+" spending. Check which activities and people it includes."]);

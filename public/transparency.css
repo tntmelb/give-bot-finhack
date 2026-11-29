@@ -1,0 +1,11 @@
+.cause-ledger { display: grid; margin-top: 16px; }
+.cause-ledger-row { display: grid; grid-template-columns: 65px minmax(0,1fr) auto; align-items: center; gap: 14px; color: var(--dark); border-top: 1px solid var(--line); padding: 14px 0; }
+.cause-ledger-row:hover b { color: var(--blue); }
+.cause-ledger-row span { display: grid; gap: 4px; }
+.cause-ledger-row small { color: var(--muted); }
+.cause-ledger-row .cause-logo { width: 65px; height: 35px; object-fit: contain; padding: 3px; }
+.cause-ledger-value { text-align: right; }
+@media(max-width:440px) {
+  .cause-ledger-row { grid-template-columns: 46px minmax(0,1fr) auto; gap: 8px; }
+  .cause-ledger-row .cause-logo { width: 46px; }
+}

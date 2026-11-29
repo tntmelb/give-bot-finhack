@@ -107,9 +107,10 @@
     return [...remote,...local].sort((a,b)=>b.at-a.at);
   }
   function inputPence(value) {
-    const match = /^(\d+)(?:\.(\d{1,2}))?$/.exec(String(value).trim());
+    // Accepts every form a number field can submit: "50", "50.5", "50.", ".99".
+    const match = /^(?:(\d+)(?:\.(\d{0,2}))?|\.(\d{1,2}))$/.exec(String(value).trim());
     if (!match) return null;
-    const pence = Number(match[1]) * 100 + Number((match[2] || "").padEnd(2, "0"));
+    const pence = Number(match[1] || 0) * 100 + Number((match[2] || match[3] || "").padEnd(2, "0"));
     return Number.isSafeInteger(pence) && pence > 0 && pence <= maximumPence ? pence : null;
   }
   function donationPence(pricePence, rate) {
@@ -132,8 +133,9 @@
   }
   function save(data) {
     fallback = data;
-    try { localStorage.setItem(key, JSON.stringify(data)); } catch { memoryOnly = true; }
+    try { localStorage.setItem(key, JSON.stringify(data)); return true; } catch { memoryOnly = true; return false; }
   }
+  const unsavedWarning = () => t("Trình duyệt đã chặn lưu trữ. Thay đổi này chỉ tồn tại đến khi bạn tải lại trang.","Your browser blocked storage. This change will be lost when you refresh or close the page.");
   function id() {
     return crypto.randomUUID?.() || Date.now().toString(36) + Math.random().toString(36).slice(2,8);
   }
@@ -376,6 +378,7 @@
   document.addEventListener("input", event => {
     if (event.target.matches('[data-wa-form="order"] input[name="amount"]') && demoDraft) {
       const pence = inputPence(event.target.value);
+      if (pence !== null) event.target.form.querySelector(".wa-form-error").hidden = true;
       event.target.form.querySelector("[data-wa-estimate]").textContent =
         pence === null ? "—" : currency(donationPence(pence, demoDraft.rate) / 100);
     }
@@ -426,22 +429,27 @@
       communityFilter = "mine"; ctx.close(); ctx.refresh();
     } else if (form.dataset.waForm === "order" && demoDraft) {
       const pricePence = inputPence(payload.get("amount"));
-      if (pricePence === null) return;
+      if (pricePence === null) {
+        const warning=form.querySelector(".wa-form-error");
+        if(warning){warning.textContent=t("Nhập số tiền hợp lệ, tối đa hai chữ số thập phân.","Enter a valid amount in pounds with up to two decimal places, for example 50 or 0.99.");warning.hidden=false;}
+        return;
+      }
       const draft=demoDraft,submit=form.querySelector('[type="submit"]');
       if(submit.disabled)return;
       submit.disabled=true;
+      let stored=true;
       try {
         if(preview){
           const now=Date.now();
           const order={...draft,pricePence,giftPence:donationPence(pricePence,draft.rate),status:"confirmed",created:now,times:[now,now]};
-          if(!data.orders.some(o=>o.id===order.id)){data.orders.unshift(order);addNotice(data,order);save(data);}
+          if(!data.orders.some(o=>o.id===order.id)){data.orders.unshift(order);addNotice(data,order);stored=save(data);}
           window.dispatchEvent(new Event("givebot:cashback"));
         } else {
           const {receipt}=await request("/samples",{id:draft.id,merchant:draft.merchantId,department:draft.department,cause:draft.orgId,pricePence});
           upsert(receipt);
         }
         if(demoDraft===draft) demoDraft=null;
-        ctx.close();ctx.go("history");ctx.notify(t("Đã phân bổ tiền hoàn lại.","Sample cashback automatically allocated."));
+        ctx.close();ctx.go("history");ctx.notify(stored?t("Đã phân bổ tiền hoàn lại.","Sample cashback automatically allocated."):unsavedWarning());
       } catch(error) {
         const warning=form.querySelector(".wa-form-error");
         warning.textContent=error.message;warning.hidden=false;submit.disabled=false;
@@ -467,9 +475,11 @@
         if(!order || order.sample===false || order.status==="refunded") return;
         el.disabled=true;
         try {
+          let stored=true;
           if(order.remote) upsert((await request("/samples/"+encodeURIComponent(i)+"/refund",{})).receipt);
-          else {order.refunded=Date.now();order.status="refunded";addNotice(data,order);save(data);window.dispatchEvent(new Event("givebot:cashback"));}
+          else {order.refunded=Date.now();order.status="refunded";addNotice(data,order);stored=save(data);window.dispatchEvent(new Event("givebot:cashback"));}
           updateAndReopen(()=>detail(i));
+          if(!stored)ctx.notify(unsavedWarning());
         } catch(error){ctx.notify(error.message);el.disabled=false;}
         break;
       }

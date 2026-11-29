@@ -275,8 +275,8 @@
     const broaderScope = /\b(?:across|wider|broader|all charitable|whole charity|whole organisation|includes other|including other|several programmes|multiple programmes)\b/i.test(claim);
     const exclusive = exclusiveWording(claim);
     const scopeQuestion = matchedAmount && !r.grant && namesProject && (exclusive || !broaderScope);
-    // Names are matched as capitalised whole words, so "people without shelter" is not read as Shelter.
-    const namesOrg = name => new RegExp("(?<![\\p{L}\\p{N}])"+name.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![\\p{L}\\p{N}])","u").test(claim);
+    // Names are matched as whole words starting with a capital, in any other casing, so "people without shelter" is not read as Shelter.
+    const namesOrg = name => [...claim.matchAll(new RegExp("(?<![\\p{L}\\p{N}])"+name.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![\\p{L}\\p{N}])","giu"))].some(match=>/^\p{Lu}/u.test(match[0]));
     const otherOrg = !claim.toLocaleLowerCase("en-GB").includes(org.name.toLocaleLowerCase("en-GB")) && window.WE_ORGS.find(o => o.id!==org.id && namesOrg(o.name));
     const headline = otherOrg ? "The claim names a different organisation"
       : scopeQuestion ? "Check whether the amount belongs to this project"

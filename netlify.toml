@@ -1,0 +1,3 @@
+[build]
+  command = "unzip -oq Give_Bot_GitHub_Starter.zip 'package.json' 'package-lock.json' 'scripts/build.mjs' 'public/*' && npm run build"
+  publish = "demo-dist"

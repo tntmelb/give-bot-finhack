@@ -378,6 +378,7 @@
   document.addEventListener("input", event => {
     if (event.target.matches('[data-wa-form="order"] input[name="amount"]') && demoDraft) {
       const pence = inputPence(event.target.value);
+      if (pence !== null) event.target.form.querySelector(".wa-form-error").hidden = true;
       event.target.form.querySelector("[data-wa-estimate]").textContent =
         pence === null ? "—" : currency(donationPence(pence, demoDraft.rate) / 100);
     }
